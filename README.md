@@ -302,3 +302,9 @@ python create_test_users.py
 - **Live UPI Payment Gateway:** Direct UPI/QR payment verification inside `checkout.html`.
 - **Analytics Dashboard:** Peak-hour demand charts in `admin.html` for vendor inventory planning.
 - **Additional Campus Services:** Expansion to hostel laundry, stationery, and auditorium/hall bookings.
+-
+- <img width="1227" height="602" alt="image" src="https://github.com/user-attachments/assets/bc539dd1-470f-42ab-a102-5d97e41915a7" />
+<img width="916" height="793" alt="image" src="https://github.com/user-attachments/assets/373aaf2b-289a-4c87-8979-0310c6b7b4ed" />
+<img width="1312" height="826" alt="image" src="https://github.com/user-attachments/assets/5c1b4428-87d8-46d8-bc71-93185819dffe" />
+<img width="1445" height="727" alt="image" src="https://github.com/user-attachments/assets/3ae92b69-1143-4f49-97ae-8d8c569654d7" />
+
